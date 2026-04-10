@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49c803dc8d444ebdb444211397de4a00, type: 3}
+  m_Name: EggsParameters
+  m_EditorClassIdentifier: Assembly-CSharp::Eggs.EggsParameters
+  <defaultRespawnTime>k__BackingField: 3
+  <configs>k__BackingField:
+  - rid: 5573891212706024
+  - rid: 5573891212706025
+  - rid: 5573891212706026
+  - rid: 5573891212706029
+  - rid: 5573891212706027
+  - rid: 5573891212706028
+  - rid: 5573891212706030
+  references:
+    version: 2
+    RefIds:
+    - rid: 5573891212706024
+      type: {class: PlainEggConfig, ns: Eggs, asm: Assembly-CSharp}
+      data:
+        <maxCount>k__BackingField: 9999
+        <type>k__BackingField: 0
+        <view>k__BackingField: {fileID: 2834022521908695333, guid: 76c8eecbbf5e811458906b6eca3ad0de, type: 3}
+        <health>k__BackingField: 50
+        <reward>k__BackingField: 5
+    - rid: 5573891212706025
+      type: {class: FireEggConfig, ns: Eggs, asm: Assembly-CSharp}
+      data:
+        <maxCount>k__BackingField: 3
+        <type>k__BackingField: 3
+        <view>k__BackingField: {fileID: 8964168467330201578, guid: 18da69af30b73b94eba6cf12df95ff9f, type: 3}
+        <health>k__BackingField: 150
+        <reward>k__BackingField: 15
+        <flameParticle>k__BackingField: {fileID: 1778155769825119001, guid: 32288810a1efc4f40a58eb8c60b729cb, type: 3}
+        <eggsCount>k__BackingField: 3
+        <range>k__BackingField: 1
+        <damage>k__BackingField: 700
+    - rid: 5573891212706026
+      type: {class: GreedyEggConfig, ns: Eggs, asm: Assembly-CSharp}
+      data:
+        <maxCount>k__BackingField: 4
+        <type>k__BackingField: 4
+        <view>k__BackingField: {fileID: 6729355743885942490, guid: 553cc0f25b1e93a4d92ad3accfa0f055, type: 3}
+        <health>k__BackingField: 400
+        <reward>k__BackingField: 15
+        <range>k__BackingField: 1.1
+        <multiplier>k__BackingField: 0.5
+    - rid: 5573891212706027
+      type: {class: GrowEggConfig, ns: Eggs, asm: Assembly-CSharp}
+      data:
+        <maxCount>k__BackingField: 2
+        <type>k__BackingField: 2
+        <view>k__BackingField: {fileID: 7314491102561358288, guid: 8932e6046331ecb40bfe4dd213680849, type: 3}
+        <health>k__BackingField: 600
+        <reward>k__BackingField: 40
+        <count>k__BackingField: 4
+        <growParticle>k__BackingField: {fileID: 7691897715868712577, guid: d064a1b98de79df4dafeb015e6326cda, type: 3}
+        <size>k__BackingField: 1
+    - rid: 5573891212706028
+      type: {class: MeteorEggConfig, ns: Eggs, asm: Assembly-CSharp}
+      data:
+        <maxCount>k__BackingField: 2
+        <type>k__BackingField: 5
+        <view>k__BackingField: {fileID: 6729355743885942490, guid: 726867891ea21284bbaa25b5363b82dd, type: 3}
+        <health>k__BackingField: 800
+        <reward>k__BackingField: 50
+        <meteor>k__BackingField: {fileID: 3392610467864804757, guid: c78760cbb6bd2ca4c8e3bb8fabfbe1ba, type: 3}
+    - rid: 5573891212706029
+      type: {class: WaterEggConfig, ns: Eggs, asm: Assembly-CSharp}
+      data:
+        <maxCount>k__BackingField: 4
+        <type>k__BackingField: 1
+        <view>k__BackingField: {fileID: 7763487559623946733, guid: 6d503a595cceacc438091d73b80b8a09, type: 3}
+        <health>k__BackingField: 800
+        <reward>k__BackingField: 100
+        <multiplier>k__BackingField: 2
+    - rid: 5573891212706030
+      type: {class: VoidEggConfig, ns: Eggs, asm: Assembly-CSharp}
+      data:
+        <maxCount>k__BackingField: 1
+        <type>k__BackingField: 6
+        <view>k__BackingField: {fileID: 6729355743885942490, guid: 9eeb61a4e9c82544c97671fededc8742, type: 3}
+        <health>k__BackingField: 1600
+        <reward>k__BackingField: 100
+        <effect>k__BackingField: {fileID: 6029689511144396138, guid: 2ba6560a3f7bfa44ba76b576cefb0615, type: 3}

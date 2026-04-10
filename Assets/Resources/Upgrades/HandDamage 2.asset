@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8642988d22694839a3d4a408c055921e, type: 3}
+  m_Name: HandDamage 2
+  m_EditorClassIdentifier: Assembly-CSharp::Upgrades.Parameters.UpgradeBase
+  <goldCost>k__BackingField: 15000
+  <icon>k__BackingField: {fileID: 5787488379119666929, guid: 2b7ad1ac13ab99d4db1840d6a3aae4cc, type: 3}
+  upgrade:
+    rid: 5573846128918632
+  references:
+    version: 2
+    RefIds:
+    - rid: 5573846128918632
+      type: {class: MouseDamageUpgrade, ns: Upgrades.Parameters, asm: Assembly-CSharp}
+      data:
+        <damage>k__BackingField: 8
+        <description>k__BackingField: Increases damage per click by 8

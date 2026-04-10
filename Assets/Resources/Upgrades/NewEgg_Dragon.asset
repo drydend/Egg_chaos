@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8642988d22694839a3d4a408c055921e, type: 3}
+  m_Name: NewEgg_Dragon
+  m_EditorClassIdentifier: Assembly-CSharp::Upgrades.Parameters.UpgradeBase
+  <goldCost>k__BackingField: 10
+  <icon>k__BackingField: {fileID: 7491843820410354998, guid: c1b185713ef00e848b70476d67d94303, type: 3}
+  upgrade:
+    rid: 5573846128918624
+  references:
+    version: 2
+    RefIds:
+    - rid: 5573846128918624
+      type: {class: NewEggUpgrade, ns: Upgrades.Parameters, asm: Assembly-CSharp}
+      data:
+        <egg>k__BackingField: 3
+        <description>k__BackingField: 'Adds a new type of egg: the dragon egg. Sets
+          adjacent tiles on fire when destroyed'

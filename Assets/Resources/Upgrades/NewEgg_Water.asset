@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8642988d22694839a3d4a408c055921e, type: 3}
+  m_Name: NewEgg_Water
+  m_EditorClassIdentifier: Assembly-CSharp::Upgrades.Parameters.UpgradeBase
+  <goldCost>k__BackingField: 300
+  <icon>k__BackingField: {fileID: 3337420677509456289, guid: 407ef3caacfe62c488e14607c146a413, type: 3}
+  upgrade:
+    rid: 5573846128918622
+  references:
+    version: 2
+    RefIds:
+    - rid: 5573846128918622
+      type: {class: NewEggUpgrade, ns: Upgrades.Parameters, asm: Assembly-CSharp}
+      data:
+        <egg>k__BackingField: 1
+        <description>k__BackingField: 'Adds a new type of egg: the Water Egg. When
+          destroyed, it enchants the nest: doubles the reward from the next egg'

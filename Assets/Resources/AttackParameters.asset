@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14b124087f704b6da4afa639bcc84715, type: 3}
+  m_Name: AttackParameters
+  m_EditorClassIdentifier: Assembly-CSharp::Eggs.AttackParameters
+  cooldown: 0.05
+  damage: 25
+  eggHitEffect: {fileID: 4917417491880458248, guid: 5ff128230a9db044a9f43d967f358abe, type: 3}
+  groundHitEffect: {fileID: 4917417491880458248, guid: 13089fa00d014cb4bb7145698b9663b4, type: 3}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8642988d22694839a3d4a408c055921e, type: 3}
+  m_Name: NewNest 3
+  m_EditorClassIdentifier: Assembly-CSharp::Upgrades.Parameters.UpgradeBase
+  <goldCost>k__BackingField: 15000
+  <icon>k__BackingField: {fileID: 4845210358335541587, guid: 9fc324dda56f82a468d7bb0dbb3afb16, type: 3}
+  upgrade:
+    rid: 5573846128918621
+  references:
+    version: 2
+    RefIds:
+    - rid: 5573846128918621
+      type: {class: NewSpotUpgrade, ns: Upgrades.Parameters, asm: Assembly-CSharp}
+      data:
+        <newSpotsCount>k__BackingField: 10
+        <description>k__BackingField: Adds 10 new eggs nests to the field

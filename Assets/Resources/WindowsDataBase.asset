@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82470b18be544918a6da5c2a0b78cf27, type: 3}
+  m_Name: WindowsDataBase
+  m_EditorClassIdentifier: TinyServices.Windows.Runtime::TinyServices.Windows.WindowsDataBase
+  all:
+  - {fileID: 5042915238154437829, guid: 42a0a7281c57d924f96d08082d06c0b3, type: 3}
+  standalone: []
+  mobile: []
